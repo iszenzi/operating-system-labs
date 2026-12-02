@@ -1,0 +1,11 @@
+create 10 -1
+create 20 -1
+exec 10 time
+exec 10 start
+exec 20 time
+pingall
+exec 10 stop
+exec 10 time
+remove 20
+pingall
+exit
