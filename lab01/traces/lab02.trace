@@ -1,0 +1,132 @@
+3290  execve("./build/parent", ["./build/parent"], 0xfffff588ae68 /* 19 vars */) = 0
+3290  brk(NULL)                         = 0xae70d6319000
+3290  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe6263bd56000
+3290  faccessat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab02>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+3290  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab02>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+3290  fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=22164, ...}) = 0
+3290  mmap(NULL, 22164, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xe6263bd50000
+3290  close(3</etc/ld.so.cache>)        = 0
+3290  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab02>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6>
+3290  read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+3290  fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+3290  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe6263bb4f000
+3290  mmap(0xe6263bb50000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xe6263bb50000
+3290  munmap(0xe6263bb4f000, 4096)      = 0
+3290  munmap(0xe6263bd0e000, 61328)     = 0
+3290  mprotect(0xe6263bcea000, 77824, PROT_NONE) = 0
+3290  mmap(0xe6263bcfd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xe6263bcfd000
+3290  mmap(0xe6263bd02000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe6263bd02000
+3290  close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0
+3290  set_tid_address(0xe6263bd56fb0)   = 3290
+3290  set_robust_list(0xe6263bd56fc0, 24) = 0
+3290  rseq(0xe6263bd57600, 0x20, 0, 0xd428bc00) = 0
+3290  mprotect(0xe6263bcfd000, 12288, PROT_READ) = 0
+3290  mprotect(0xae70c6d3f000, 4096, PROT_READ) = 0
+3290  mprotect(0xe6263bd5b000, 8192, PROT_READ) = 0
+3290  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+3290  munmap(0xe6263bd50000, 22164)     = 0
+3290  rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+3290  getpid()                          = 3290
+3290  write(2</tmp/osi-traces.L4a2PGux/lab02.err>, "[\320\240\320\276\320\264\320\270\321\202\320\265\320\273\321\214 PID=3290] \320\222\320\262\320\265\320\264\320\270\321\202\320\265 \320\277\321\203\321\202\321\214 \320\272 \321\204\320\260\320\271\320\273\321\203:\n", 67) = 67
+3290  getrandom("\x52\x9e\xab\x94\x9c\xdb\x60\x17", 8, GRND_NONBLOCK) = 8
+3290  brk(NULL)                         = 0xae70d6319000
+3290  brk(0xae70d633a000)               = 0xae70d633a000
+3290  fstat(0<pipe:[13215]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+3290  read(0<pipe:[13215]>, "examples/numbers.txt\n", 4096) = 21
+3290  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab02>, "examples/numbers.txt", O_RDONLY) = 3</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>
+3290  pipe2([4<pipe:[14702]>, 5<pipe:[14702]>], 0) = 0
+3290  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xe6263bd56fb0) = 3291
+3290  close(3</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>) = 0
+3290  close(5<pipe:[14702]>)            = 0
+3290  getpid( <unfinished ...>
+3291  set_robust_list(0xe6263bd56fc0, 24 <unfinished ...>
+3290  <... getpid resumed>)             = 3290
+3290  write(2</tmp/osi-traces.L4a2PGux/lab02.err>, "[\320\240\320\276\320\264\320\270\321\202\320\265\320\273\321\214 PID=3290] \320\227\320\260\320\277\321\203\321\211\320\265\320\275 \320\264\320\276\321\207\320\265\321\200\320\275\320\270\320\271 \320\277\321\200\320\276\321\206\320\265\321\201\321\201 PID=3291\n", 84) = 84
+3291  <... set_robust_list resumed>)    = 0
+3290  read(4<pipe:[14702]>,  <unfinished ...>
+3291  close(4<pipe:[14702]>)            = 0
+3291  dup3(3</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>, 0<pipe:[13215]>, 0) = 0</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>
+3291  close(3</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>) = 0
+3291  dup3(5<pipe:[14702]>, 1</tmp/osi-traces.L4a2PGux/lab02.out>, 0) = 1<pipe:[14702]>
+3291  close(5<pipe:[14702]>)            = 0
+3291  execve("./build/child", ["child"], 0xfffff9eab618 /* 19 vars */) = 0
+3291  brk(NULL)                         = 0xb6466611e000
+3291  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf13e189fb000
+3291  faccessat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab02>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+3291  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab02>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+3291  fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=22164, ...}) = 0
+3291  mmap(NULL, 22164, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xf13e189f5000
+3291  close(3</etc/ld.so.cache>)        = 0
+3291  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab02>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6>
+3291  read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+3291  fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+3291  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf13e187f4000
+3291  mmap(0xf13e18800000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xf13e18800000
+3291  munmap(0xf13e187f4000, 49152)     = 0
+3291  munmap(0xf13e189be000, 16272)     = 0
+3291  mprotect(0xf13e1899a000, 77824, PROT_NONE) = 0
+3291  mmap(0xf13e189ad000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xf13e189ad000
+3291  mmap(0xf13e189b2000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xf13e189b2000
+3291  close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0
+3291  set_tid_address(0xf13e189fbfb0)   = 3291
+3291  set_robust_list(0xf13e189fbfc0, 24) = 0
+3291  rseq(0xf13e189fc600, 0x20, 0, 0xd428bc00) = 0
+3291  mprotect(0xf13e189ad000, 12288, PROT_READ) = 0
+3291  mprotect(0xb64647a4f000, 4096, PROT_READ) = 0
+3291  mprotect(0xf13e18a00000, 8192, PROT_READ) = 0
+3291  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+3291  munmap(0xf13e189f5000, 22164)     = 0
+3291  rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0
+3291  getpid()                          = 3291
+3291  write(2</tmp/osi-traces.L4a2PGux/lab02.err>, "[\320\224\320\276\321\207\320\265\321\200\320\275\320\270\320\271 PID=3291] \320\236\320\261\321\200\320\260\320\261\320\276\321\202\320\272\320\260 \321\204\320\260\320\271\320\273\320\260\n", 58) = 58
+3291  getrandom("\x3c\x10\x63\xe5\xf2\x1f\x0e\x26", 8, GRND_NONBLOCK) = 8
+3291  brk(NULL)                         = 0xb6466611e000
+3291  brk(0xb6466613f000)               = 0xb6466613f000
+3291  fstat(0</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>, {st_mode=S_IFREG|0644, st_size=142, ...}) = 0
+3291  read(0</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>, "1.5 2.25 -0.75\n10 -2.5 0.5\n1e2 -2.5e1 .125\n0 0 0\n-1.5 -2.25 -0.25\n42.5\n0.125 0.25 0.5\n5 -5 2.75 -2.75\n1 2 3 4 5 6 7 8 9 10\n2.5e-"..., 4096) = 142
+3291  fstat(1<pipe:[14702]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+3291  write(1<pipe:[14702]>, "3\n", 2 <unfinished ...>
+3290  <... read resumed>"3\n", 4096)    = 2
+3291  <... write resumed>)              = 2
+3291  write(1<pipe:[14702]>, "8\n", 2 <unfinished ...>
+3290  write(1</tmp/osi-traces.L4a2PGux/lab02.out>, "3\n", 2) = 2
+3291  <... write resumed>)              = 2
+3291  write(1<pipe:[14702]>, "75.125\n", 7 <unfinished ...>
+3290  read(4<pipe:[14702]>,  <unfinished ...>
+3291  <... write resumed>)              = 7
+3291  write(1<pipe:[14702]>, "0\n", 2 <unfinished ...>
+3290  <... read resumed>"8\n75.125\n", 4096) = 9
+3291  <... write resumed>)              = 2
+3291  write(1<pipe:[14702]>, "-4\n", 3 <unfinished ...>
+3290  write(1</tmp/osi-traces.L4a2PGux/lab02.out>, "8\n75.125\n", 9 <unfinished ...>
+3291  <... write resumed>)              = 3
+3291  write(1<pipe:[14702]>, "42.5\n", 5 <unfinished ...>
+3290  <... write resumed>)              = 9
+3291  <... write resumed>)              = 5
+3291  write(1<pipe:[14702]>, "0.875\n", 6 <unfinished ...>
+3290  read(4<pipe:[14702]>,  <unfinished ...>
+3291  <... write resumed>)              = 6
+3291  write(1<pipe:[14702]>, "0\n", 2 <unfinished ...>
+3290  <... read resumed>"0\n-4\n42.5\n0.875\n", 4096) = 16
+3291  <... write resumed>)              = 2
+3291  write(1<pipe:[14702]>, "55\n", 3 <unfinished ...>
+3290  write(1</tmp/osi-traces.L4a2PGux/lab02.out>, "0\n-4\n42.5\n0.875\n", 16 <unfinished ...>
+3291  <... write resumed>)              = 3
+3291  write(1<pipe:[14702]>, "1.00100005\n", 11 <unfinished ...>
+3290  <... write resumed>)              = 16
+3291  <... write resumed>)              = 11
+3291  read(0</tmp/tmp.SkCDY0clqF/lab02/examples/numbers.txt>,  <unfinished ...>
+3290  read(4<pipe:[14702]>,  <unfinished ...>
+3291  <... read resumed>"", 4096)       = 0
+3291  exit_group(0 <unfinished ...>
+3290  <... read resumed>"0\n55\n1.00100005\n", 4096) = 16
+3291  <... exit_group resumed>)         = ?
+3290  write(1</tmp/osi-traces.L4a2PGux/lab02.out>, "0\n55\n1.00100005\n", 16 <unfinished ...>
+3291  +++ exited with 0 +++
+3290  <... write resumed>)              = 16
+3290  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=3291, si_uid=501, si_status=0, si_utime=0, si_stime=0} ---
+3290  read(4<pipe:[14702]>, "", 4096)   = 0
+3290  close(4<pipe:[14702]>)            = 0
+3290  wait4(3291, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 3291
+3290  exit_group(0)                     = ?
+3290  +++ exited with 0 +++

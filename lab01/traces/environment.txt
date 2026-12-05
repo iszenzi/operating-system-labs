@@ -1,0 +1,5 @@
+Ubuntu 24.04.5 LTS
+Linux 6.8.0-155-generic aarch64 GNU/Linux
+strace -- version 6.8
+cp (GNU coreutils) 9.4
+13.3.0

@@ -1,0 +1,85 @@
+3387  execve("./build/dynamic", ["./build/dynamic"], 0xffffe717fa68 /* 19 vars */) = 0
+3387  brk(NULL)                         = 0xc5fec40a5000
+3387  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe5d6fc4c0000
+3387  faccessat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab05>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+3387  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab05>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+3387  fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=22164, ...}) = 0
+3387  mmap(NULL, 22164, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xe5d6fc4ba000
+3387  close(3</etc/ld.so.cache>)        = 0
+3387  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab05>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6>
+3387  read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+3387  fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+3387  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe5d6fc2b9000
+3387  mmap(0xe5d6fc2c0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xe5d6fc2c0000
+3387  munmap(0xe5d6fc2b9000, 28672)     = 0
+3387  munmap(0xe5d6fc47e000, 36752)     = 0
+3387  mprotect(0xe5d6fc45a000, 77824, PROT_NONE) = 0
+3387  mmap(0xe5d6fc46d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xe5d6fc46d000
+3387  mmap(0xe5d6fc472000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe5d6fc472000
+3387  close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0
+3387  set_tid_address(0xe5d6fc4c0fb0)   = 3387
+3387  set_robust_list(0xe5d6fc4c0fc0, 24) = 0
+3387  rseq(0xe5d6fc4c1600, 0x20, 0, 0xd428bc00) = 0
+3387  mprotect(0xe5d6fc46d000, 12288, PROT_READ) = 0
+3387  mprotect(0xc5fec261f000, 4096, PROT_READ) = 0
+3387  mprotect(0xe5d6fc4c5000, 8192, PROT_READ) = 0
+3387  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+3387  munmap(0xe5d6fc4ba000, 22164)     = 0
+3387  getrandom("\xc1\x22\x6b\x71\xe9\x4b\x26\x29", 8, GRND_NONBLOCK) = 8
+3387  brk(NULL)                         = 0xc5fec40a5000
+3387  brk(0xc5fec40c6000)               = 0xc5fec40c6000
+3387  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab05>, "./build/liblabmath1.so", O_RDONLY|O_CLOEXEC) = 3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath1.so>
+3387  read(3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath1.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\200\25\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\"\0!\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\254\t\0\0\0\0\0\0\254\t\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0"..., 832) = 832
+3387  fstat(3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath1.so>, {st_mode=S_IFREG|0775, st_size=73216, ...}) = 0
+3387  getcwd("/tmp/tmp.SkCDY0clqF/lab05", 128) = 26
+3387  mmap(NULL, 196656, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe5d6fc28f000
+3387  mmap(0xe5d6fc290000, 131120, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath1.so>, 0) = 0xe5d6fc290000
+3387  munmap(0xe5d6fc28f000, 4096)      = 0
+3387  munmap(0xe5d6fc2b1000, 57392)     = 0
+3387  mprotect(0xe5d6fc291000, 122880, PROT_NONE) = 0
+3387  mmap(0xe5d6fc2af000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath1.so>, 0xf000) = 0xe5d6fc2af000
+3387  close(3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath1.so>) = 0
+3387  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab05>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+3387  fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=22164, ...}) = 0
+3387  mmap(NULL, 22164, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xe5d6fc4ba000
+3387  close(3</etc/ld.so.cache>)        = 0
+3387  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab05>, "/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libm.so.6>
+3387  read(3</usr/lib/aarch64-linux-gnu/libm.so.6>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\08\1\t\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\210J\10\0\0\0\0\0\210J\10\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0"..., 832) = 832
+3387  fstat(3</usr/lib/aarch64-linux-gnu/libm.so.6>, {st_mode=S_IFREG|0644, st_size=591800, ...}) = 0
+3387  mmap(NULL, 720920, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe5d6fc1df000
+3387  mmap(0xe5d6fc1e0000, 655384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libm.so.6>, 0) = 0xe5d6fc1e0000
+3387  munmap(0xe5d6fc1df000, 4096)      = 0
+3387  munmap(0xe5d6fc281000, 57368)     = 0
+3387  mprotect(0xe5d6fc265000, 106496, PROT_NONE) = 0
+3387  mmap(0xe5d6fc27f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libm.so.6>, 0x8f000) = 0xe5d6fc27f000
+3387  close(3</usr/lib/aarch64-linux-gnu/libm.so.6>) = 0
+3387  mprotect(0xe5d6fc27f000, 4096, PROT_READ) = 0
+3387  mprotect(0xe5d6fc2af000, 4096, PROT_READ) = 0
+3387  munmap(0xe5d6fc4ba000, 22164)     = 0
+3387  write(2</tmp/osi-traces.L4a2PGux/dynamic.err>, "\320\232\320\276\320\274\320\260\320\275\320\264\321\213: 1 A B e, 2 x, 0. \320\222\321\213\321\205\320\276\320\264: EOF.\n", 50) = 50
+3387  fstat(0</tmp/tmp.SkCDY0clqF/lab05/examples/commands.txt>, {st_mode=S_IFREG|0755, st_size=50, ...}) = 0
+3387  read(0</tmp/tmp.SkCDY0clqF/lab05/examples/commands.txt>, "1 0 3.14159265 0.5\n2 42\n0\n1 0 3.14159265 0.5\n2 42\n", 4096) = 50
+3387  fstat(1</tmp/osi-traces.L4a2PGux/dynamic.out>, {st_mode=S_IFREG|0664, st_size=0, ...}) = 0
+3387  write(1</tmp/osi-traces.L4a2PGux/dynamic.out>, "1.93306208\n", 11) = 11
+3387  write(1</tmp/osi-traces.L4a2PGux/dynamic.out>, "101010\n", 7) = 7
+3387  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF/lab05>, "./build/liblabmath2.so", O_RDONLY|O_CLOEXEC) = 3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath2.so>
+3387  read(3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath2.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\26\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\"\0!\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\30\n\0\0\0\0\0\0\30\n\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0"..., 832) = 832
+3387  fstat(3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath2.so>, {st_mode=S_IFREG|0775, st_size=73408, ...}) = 0
+3387  getcwd("/tmp/tmp.SkCDY0clqF/lab05", 128) = 26
+3387  mmap(NULL, 196656, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe5d6fc1af000
+3387  mmap(0xe5d6fc1b0000, 131120, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath2.so>, 0) = 0xe5d6fc1b0000
+3387  munmap(0xe5d6fc1af000, 4096)      = 0
+3387  munmap(0xe5d6fc1d1000, 57392)     = 0
+3387  mprotect(0xe5d6fc1b1000, 122880, PROT_NONE) = 0
+3387  mmap(0xe5d6fc1cf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath2.so>, 0xf000) = 0xe5d6fc1cf000
+3387  close(3</tmp/tmp.SkCDY0clqF/lab05/build/liblabmath2.so>) = 0
+3387  mprotect(0xe5d6fc1cf000, 4096, PROT_READ) = 0
+3387  munmap(0xe5d6fc290000, 131120)    = 0
+3387  write(2</tmp/osi-traces.L4a2PGux/dynamic.err>, "\320\240\320\265\320\260\320\273\320\270\320\267\320\260\321\206\320\270\321\217 2\n", 23) = 23
+3387  write(1</tmp/osi-traces.L4a2PGux/dynamic.out>, "1.95835137\n", 11) = 11
+3387  write(1</tmp/osi-traces.L4a2PGux/dynamic.out>, "1120\n", 5) = 5
+3387  read(0</tmp/tmp.SkCDY0clqF/lab05/examples/commands.txt>, "", 4096) = 0
+3387  munmap(0xe5d6fc1b0000, 131120)    = 0
+3387  munmap(0xe5d6fc1e0000, 655384)    = 0
+3387  exit_group(0)                     = ?
+3387  +++ exited with 0 +++

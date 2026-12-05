@@ -1,0 +1,182 @@
+3254  execve("/usr/bin/cp", ["cp", "--reflink=never", "source.txt", "target.txt"], 0xffffd577edd0 /* 19 vars */) = 0
+3254  brk(NULL)                         = 0xb1a642bc3000
+3254  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfd53c4b1e000
+3254  faccessat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+3254  fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=22164, ...}) = 0
+3254  mmap(NULL, 22164, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xfd53c4b18000
+3254  close(3</etc/ld.so.cache>)        = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libselinux.so.1>
+3254  read(3</usr/lib/aarch64-linux-gnu/libselinux.so.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\220\1\3\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0\34\0\33\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0<\270\2\0\0\0\0\0<\270\2\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0"..., 832) = 832
+3254  fstat(3</usr/lib/aarch64-linux-gnu/libselinux.so.1>, {st_mode=S_IFREG|0644, st_size=198800, ...}) = 0
+3254  mmap(NULL, 337472, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfd53c4a92000
+3254  mmap(0xfd53c4aa0000, 271936, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libselinux.so.1>, 0) = 0xfd53c4aa0000
+3254  munmap(0xfd53c4a92000, 57344)     = 0
+3254  munmap(0xfd53c4ae3000, 5696)      = 0
+3254  mprotect(0xfd53c4acc000, 77824, PROT_NONE) = 0
+3254  mmap(0xfd53c4adf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libselinux.so.1>, 0x2f000) = 0xfd53c4adf000
+3254  mmap(0xfd53c4ae1000, 5696, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfd53c4ae1000
+3254  close(3</usr/lib/aarch64-linux-gnu/libselinux.so.1>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/lib/aarch64-linux-gnu/libacl.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libacl.so.1.1.2302>
+3254  read(3</usr/lib/aarch64-linux-gnu/libacl.so.1.1.2302>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(\1\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\264l\0\0\0\0\0\0\264l\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0"..., 832) = 832
+3254  fstat(3</usr/lib/aarch64-linux-gnu/libacl.so.1.1.2302>, {st_mode=S_IFREG|0644, st_size=67432, ...}) = 0
+3254  mmap(NULL, 196640, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfd53c4a6f000
+3254  mmap(0xfd53c4a70000, 131104, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libacl.so.1.1.2302>, 0) = 0xfd53c4a70000
+3254  munmap(0xfd53c4a6f000, 4096)      = 0
+3254  munmap(0xfd53c4a91000, 57376)     = 0
+3254  mprotect(0xfd53c4a77000, 98304, PROT_NONE) = 0
+3254  mmap(0xfd53c4a8f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libacl.so.1.1.2302>, 0xf000) = 0xfd53c4a8f000
+3254  close(3</usr/lib/aarch64-linux-gnu/libacl.so.1.1.2302>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/lib/aarch64-linux-gnu/libattr.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libattr.so.1.1.2502>
+3254  read(3</usr/lib/aarch64-linux-gnu/libattr.so.1.1.2502>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(\1\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\374?\0\0\0\0\0\0\374?\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0"..., 832) = 832
+3254  fstat(3</usr/lib/aarch64-linux-gnu/libattr.so.1.1.2502>, {st_mode=S_IFREG|0644, st_size=67432, ...}) = 0
+3254  mmap(NULL, 196632, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfd53c4a3f000
+3254  mmap(0xfd53c4a40000, 131096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libattr.so.1.1.2502>, 0) = 0xfd53c4a40000
+3254  munmap(0xfd53c4a3f000, 4096)      = 0
+3254  munmap(0xfd53c4a61000, 57368)     = 0
+3254  mprotect(0xfd53c4a44000, 110592, PROT_NONE) = 0
+3254  mmap(0xfd53c4a5f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libattr.so.1.1.2502>, 0xf000) = 0xfd53c4a5f000
+3254  close(3</usr/lib/aarch64-linux-gnu/libattr.so.1.1.2502>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6>
+3254  read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0"..., 832) = 832
+3254  fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+3254  mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfd53c4872000
+3254  mmap(0xfd53c4880000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xfd53c4880000
+3254  munmap(0xfd53c4872000, 57344)     = 0
+3254  munmap(0xfd53c4a3e000, 8080)      = 0
+3254  mprotect(0xfd53c4a1a000, 77824, PROT_NONE) = 0
+3254  mmap(0xfd53c4a2d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xfd53c4a2d000
+3254  mmap(0xfd53c4a32000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfd53c4a32000
+3254  close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>
+3254  read(3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\t\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Pz\10\0\0\0\0\0Pz\10\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0"..., 832) = 832
+3254  fstat(3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, {st_mode=S_IFREG|0644, st_size=592328, ...}) = 0
+3254  mmap(NULL, 721536, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfd53c47cf000
+3254  mmap(0xfd53c47d0000, 656000, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, 0) = 0xfd53c47d0000
+3254  munmap(0xfd53c47cf000, 4096)      = 0
+3254  munmap(0xfd53c4871000, 57984)     = 0
+3254  mprotect(0xfd53c4858000, 94208, PROT_NONE) = 0
+3254  mmap(0xfd53c486f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>, 0x8f000) = 0xfd53c486f000
+3254  close(3</usr/lib/aarch64-linux-gnu/libpcre2-8.so.0.11.2>) = 0
+3254  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfd53c4b16000
+3254  set_tid_address(0xfd53c4b16b50)   = 3254
+3254  set_robust_list(0xfd53c4b16b60, 24) = 0
+3254  rseq(0xfd53c4b171a0, 0x20, 0, 0xd428bc00) = 0
+3254  mprotect(0xfd53c4a2d000, 12288, PROT_READ) = 0
+3254  mprotect(0xfd53c486f000, 4096, PROT_READ) = 0
+3254  mprotect(0xfd53c4a5f000, 4096, PROT_READ) = 0
+3254  mprotect(0xfd53c4a8f000, 4096, PROT_READ) = 0
+3254  mprotect(0xfd53c4adf000, 4096, PROT_READ) = 0
+3254  mprotect(0xb1a60cdcf000, 4096, PROT_READ) = 0
+3254  mprotect(0xfd53c4b23000, 8192, PROT_READ) = 0
+3254  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+3254  munmap(0xfd53c4b18000, 22164)     = 0
+3254  statfs("/sys/fs/selinux", 0xffffd168f0f0) = -1 ENOENT (No such file or directory)
+3254  statfs("/selinux", 0xffffd168f0f0) = -1 ENOENT (No such file or directory)
+3254  getrandom("\x6e\xae\xff\x02\xff\x3a\xea\x3f", 8, GRND_NONBLOCK) = 8
+3254  brk(NULL)                         = 0xb1a642bc3000
+3254  brk(0xb1a642be4000)               = 0xb1a642be4000
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3</proc/filesystems>
+3254  fstat(3</proc/filesystems>, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+3254  read(3</proc/filesystems>, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tproc\nnodev\tcgroup\nnodev\tcgroup2\nnodev\tcpuset\nnodev\tdevtmpfs\nnodev\tconfigfs\nnodev\tdebugfs\nnodev\ttra"..., 1024) = 427
+3254  read(3</proc/filesystems>, "", 1024) = 0
+3254  close(3</proc/filesystems>)       = 0
+3254  faccessat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/etc/selinux/config", F_OK) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive>
+3254  fstat(3</usr/lib/locale/locale-archive>, {st_mode=S_IFREG|0644, st_size=3055776, ...}) = 0
+3254  mmap(NULL, 3055776, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/locale-archive>, 0) = 0xfd53c4400000
+3254  close(3</usr/lib/locale/locale-archive>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3</etc/locale.alias>
+3254  fstat(3</etc/locale.alias>, {st_mode=S_IFREG|0644, st_size=2996, ...}) = 0
+3254  read(3</etc/locale.alias>, "# Locale name alias data base.\n# Copyright (C) 1996-2024 Free Software Foundation, Inc.\n#\n# This program is free software; you c"..., 4096) = 2996
+3254  read(3</etc/locale.alias>, "", 4096) = 0
+3254  close(3</etc/locale.alias>)       = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, {st_mode=S_IFREG|0644, st_size=258, ...}) = 0
+3254  mmap(NULL, 258, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, 0) = 0xfd53c4b1d000
+3254  close(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache>
+3254  fstat(3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache>, {st_mode=S_IFREG|0644, st_size=27028, ...}) = 0
+3254  mmap(NULL, 27028, PROT_READ, MAP_SHARED, 3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache>, 0) = 0xfd53c4b0f000
+3254  close(3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache>) = 0
+3254  futex(0xfd53c4a3166c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MEASUREMENT>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, {st_mode=S_IFREG|0644, st_size=23, ...}) = 0
+3254  mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, 0) = 0xfd53c4b1c000
+3254  close(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TELEPHONE>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_TELEPHONE>, {st_mode=S_IFREG|0644, st_size=47, ...}) = 0
+3254  mmap(NULL, 47, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TELEPHONE>, 0) = 0xfd53c4b1b000
+3254  close(3</usr/lib/locale/C.utf8/LC_TELEPHONE>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_ADDRESS>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_ADDRESS>, {st_mode=S_IFREG|0644, st_size=127, ...}) = 0
+3254  mmap(NULL, 127, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_ADDRESS>, 0) = 0xfd53c4b1a000
+3254  close(3</usr/lib/locale/C.utf8/LC_ADDRESS>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NAME>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_NAME>, {st_mode=S_IFREG|0644, st_size=62, ...}) = 0
+3254  mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NAME>, 0) = 0xfd53c4b19000
+3254  close(3</usr/lib/locale/C.utf8/LC_NAME>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_PAPER>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_PAPER>, {st_mode=S_IFREG|0644, st_size=34, ...}) = 0
+3254  mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_PAPER>, 0) = 0xfd53c4b18000
+3254  close(3</usr/lib/locale/C.utf8/LC_PAPER>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_MESSAGES>, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+3254  close(3</usr/lib/locale/C.utf8/LC_MESSAGES>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, {st_mode=S_IFREG|0644, st_size=48, ...}) = 0
+3254  mmap(NULL, 48, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, 0) = 0xfd53c4b0e000
+3254  close(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MONETARY>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_MONETARY>, {st_mode=S_IFREG|0644, st_size=270, ...}) = 0
+3254  mmap(NULL, 270, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MONETARY>, 0) = 0xfd53c4b0d000
+3254  close(3</usr/lib/locale/C.utf8/LC_MONETARY>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_COLLATE>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_COLLATE>, {st_mode=S_IFREG|0644, st_size=1406, ...}) = 0
+3254  mmap(NULL, 1406, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_COLLATE>, 0) = 0xfd53c4b0c000
+3254  close(3</usr/lib/locale/C.utf8/LC_COLLATE>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TIME>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_TIME>, {st_mode=S_IFREG|0644, st_size=3360, ...}) = 0
+3254  mmap(NULL, 3360, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TIME>, 0) = 0xfd53c4ae4000
+3254  close(3</usr/lib/locale/C.utf8/LC_TIME>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NUMERIC>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_NUMERIC>, {st_mode=S_IFREG|0644, st_size=50, ...}) = 0
+3254  mmap(NULL, 50, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NUMERIC>, 0) = 0xfd53c4ae3000
+3254  close(3</usr/lib/locale/C.utf8/LC_NUMERIC>) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_CTYPE>
+3254  fstat(3</usr/lib/locale/C.utf8/LC_CTYPE>, {st_mode=S_IFREG|0644, st_size=360460, ...}) = 0
+3254  mmap(NULL, 360460, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_CTYPE>, 0) = 0xfd53c4777000
+3254  close(3</usr/lib/locale/C.utf8/LC_CTYPE>) = 0
+3254  geteuid()                         = 501
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "target.txt", O_RDONLY|O_PATH|O_DIRECTORY) = -1 ENOENT (No such file or directory)
+3254  newfstatat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "source.txt", {st_mode=S_IFREG|0664, st_size=24, ...}, 0) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "source.txt", O_RDONLY) = 3</tmp/tmp.SkCDY0clqF/source.txt>
+3254  fstat(3</tmp/tmp.SkCDY0clqF/source.txt>, {st_mode=S_IFREG|0664, st_size=24, ...}) = 0
+3254  openat(AT_FDCWD</tmp/tmp.SkCDY0clqF>, "target.txt", O_WRONLY|O_CREAT|O_EXCL, 0664) = 4</tmp/tmp.SkCDY0clqF/target.txt>
+3254  fstat(4</tmp/tmp.SkCDY0clqF/target.txt>, {st_mode=S_IFREG|0664, st_size=0, ...}) = 0
+3254  fadvise64(3</tmp/tmp.SkCDY0clqF/source.txt>, 0, 0, POSIX_FADV_SEQUENTIAL) = 0
+3254  mmap(NULL, 139264, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfd53c4755000
+3254  read(3</tmp/tmp.SkCDY0clqF/source.txt>, "Operating systems\nLab 1\n", 131072) = 24
+3254  write(4</tmp/tmp.SkCDY0clqF/target.txt>, "Operating systems\nLab 1\n", 24) = 24
+3254  read(3</tmp/tmp.SkCDY0clqF/source.txt>, "", 131072) = 0
+3254  close(4</tmp/tmp.SkCDY0clqF/target.txt>) = 0
+3254  close(3</tmp/tmp.SkCDY0clqF/source.txt>) = 0
+3254  munmap(0xfd53c4755000, 139264)    = 0
+3254  lseek(0<pipe:[14114]>, 0, SEEK_CUR) = -1 ESPIPE (Illegal seek)
+3254  close(0<pipe:[14114]>)            = 0
+3254  close(1</tmp/osi-traces.L4a2PGux/copy.out>) = 0
+3254  close(2</tmp/osi-traces.L4a2PGux/copy.err>) = 0
+3254  exit_group(0)                     = ?
+3254  +++ exited with 0 +++
